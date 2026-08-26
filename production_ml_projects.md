@@ -517,4 +517,4 @@ SAFETY & GOVERNANCE:
 4. **Prove system reliability**: uptime, error handling, graceful degradation
 5. **Highlight engineering tradeoffs**: Why not just use X? Because Y cost/latency/complexity...
 
-These projects show you understand that **ML engineering is about building reliable decision systems that create business value**, not just training models to high accuracy on Kaggle datasets.
+
